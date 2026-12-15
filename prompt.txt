@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "One Formula, Same Face: A Reusable AI Image Recipe": a program writing one reusable image formula (face, style and light locked, prompt template with slots, same character in three scenes, quality checklist) to /output/entry.txt, 1-1000 chars.
